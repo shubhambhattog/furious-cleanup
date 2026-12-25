@@ -1,0 +1,4 @@
+# Run notes can hold private numbers. Only the template is shared.
+runs/*
+!runs/TEMPLATE.md
+.DS_Store
